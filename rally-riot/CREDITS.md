@@ -32,7 +32,7 @@ Sounds were trimmed, loudness-normalised and converted to mono MP3 for the game.
 | `sounds/camper-accel.mp3` | [chevy engine](https://freesound.org/people/kwestiononthehunt/sounds/721871/) | kwestiononthehunt | [CC0](http://creativecommons.org/publicdomain/zero/1.0/) |  |
 | `sounds/camper-drive.mp3` | [Drive by Van](https://freesound.org/people/Mochni/sounds/365219/) | Mochni | [CC0](http://creativecommons.org/publicdomain/zero/1.0/) | trimmed 0.547–1.817 s |
 | `sounds/camper-idle.mp3` | [Van Engine Start then Idle](https://freesound.org/people/joeffl/sounds/842194/) | joeffl | [CC0](http://creativecommons.org/publicdomain/zero/1.0/) | trimmed 14.172–16.46 s |
-| `sounds/crash.mp3` | [Fast Collision](https://freesound.org/people/qubodup/sounds/332056/) | qubodup | [CC0](http://creativecommons.org/publicdomain/zero/1.0/) |  |
+| `sounds/crash.mp3` | [Crash.wav](https://freesound.org/people/CogFireStudios/sounds/420356/) | CogFireStudios | [CC0](http://creativecommons.org/publicdomain/zero/1.0/) | trimmed 0–1 s |
 | `sounds/ice-break.mp3` | [Break something (ice/glass/...)](https://freesound.org/people/Aurelon/sounds/422633/) | Aurelon | [CC0](http://creativecommons.org/publicdomain/zero/1.0/) |  |
 | `sounds/ice-crack.mp3` | [Hard Glass Impact](https://freesound.org/people/deleted_user_3656686/sounds/418194/) | deleted_user_3656686 | [CC0](http://creativecommons.org/publicdomain/zero/1.0/) |  |
 | `sounds/mg.mp3` | [heavy.burst.wav](https://freesound.org/people/alienbomb/sounds/39071/) | alienbomb | [CC0](http://creativecommons.org/publicdomain/zero/1.0/) |  |
